@@ -1,0 +1,56 @@
+{
+    "tables": {
+        "students": {
+            "columns": {
+                "age": {
+                    "sdtype": "numerical",
+                    "range_is_nullable": false,
+                    "range_min": 18,
+                    "range_max": 29,
+                    "decimal_places": 0
+                },
+                "study_hours": {
+                    "sdtype": "numerical",
+                    "range_is_nullable": false,
+                    "range_min": 0.5,
+                    "range_max": 7.52,
+                    "decimal_places": 2
+                },
+                "absences": {
+                    "sdtype": "numerical",
+                    "range_is_nullable": false,
+                    "range_min": 0,
+                    "range_max": 10,
+                    "decimal_places": 0
+                },
+                "attendance_rate": {
+                    "sdtype": "numerical",
+                    "range_is_nullable": false,
+                    "range_min": 63.26,
+                    "range_max": 100.0,
+                    "decimal_places": 2
+                },
+                "exam_score": {
+                    "sdtype": "numerical",
+                    "range_is_nullable": false,
+                    "range_min": 25.32,
+                    "range_max": 100.0,
+                    "decimal_places": 2
+                },
+                "department": {
+                    "sdtype": "categorical",
+                    "range_is_nullable": false,
+                    "range_values": [
+                        "Industrial Engineering",
+                        "Computer Engineering",
+                        "Electrical Engineering",
+                        "Software Engineering"
+                    ],
+                    "high_cardinality": false
+                }
+            }
+        }
+    },
+    "relationships": [],
+    "METADATA_SPEC_VERSION": "V2"
+}
